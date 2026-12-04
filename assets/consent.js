@@ -22,7 +22,7 @@
     box.setAttribute('role', 'region'); box.setAttribute('aria-label', 'Cookie notice');
     box.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:680px;margin:0 auto;background:#fff;color:#13234A;border:1px solid #E9E4D9;border-radius:18px;padding:16px 18px;box-shadow:0 18px 40px -18px rgba(19,35,74,.45);font:15px/1.5 inherit;display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center';
     var p = d.createElement('p'); p.style.cssText = 'margin:0;flex:1 1 280px';
-    p.innerHTML = 'We would like to use Google Analytics to count visits and see which pages are useful. It sets cookies and is off unless you accept. See our <a href="/cookies" style="color:#B81F2D">cookie policy</a>.';
+    p.innerHTML = 'We would like to use Google Analytics to understand our visitors and how they use the site, so we can serve you better. It sets cookies and is off unless you accept. See our <a href="/cookies" style="color:#B81F2D">cookie policy</a>.';
     var row = d.createElement('div'); row.style.cssText = 'display:flex;gap:10px';
     function btn(label, v, primary) {
       var b = d.createElement('button'); b.type = 'button'; b.textContent = label;
