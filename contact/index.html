@@ -247,5 +247,6 @@ el.querySelector('.pupil').style.transform='translate('+(dx/d*r.width*0.26*k).to
 function onMove(e){pending=[e.clientX,e.clientY];if(raf)return;raf=requestAnimationFrame(function(){raf=null;look(pending[0],pending[1]);});}
 document.addEventListener('pointermove',onMove,{passive:true});document.addEventListener('pointerdown',onMove,{passive:true});})();
 </script>
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>
