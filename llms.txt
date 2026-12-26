@@ -14,6 +14,7 @@
 
 - [Home](https://palsacademy.co.ke/): overview of the school and its three classes
 - [About](https://palsacademy.co.ke/about): story, values, Head Teacher and teachers
+- [Admissions](https://palsacademy.co.ke/admissions): the three classes, how to enrol in four steps, fees and term dates (shared with each family directly) and school transport
 - [Contact](https://palsacademy.co.ke/contact): phone, WhatsApp, email, directions and enquiry form
 - [Privacy Policy](https://palsacademy.co.ke/privacy)
 - [Terms of Use](https://palsacademy.co.ke/terms)
